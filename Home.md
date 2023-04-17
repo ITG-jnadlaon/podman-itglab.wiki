@@ -1,5 +1,16 @@
 Welcome to the podman-itglab wiki!
+
 Figure 1.1: Container versus operating system differences
+
+
+![](https://i2.wp.com/www.adminschoice.com/wp-content/uploads/2018/06/vm-structure.png)
+
+
+
+
+
+
+
 
 
 Low hardware footprint
@@ -51,13 +62,16 @@ Podman is an open source tool for managing containers, container images and inte
 •	Podman stores local images in local file-system. Doing so avoids unnecessary client/server architecture or having daemons running on local machine.
 •	Podman follows the same command patterns as the Docker CLI, so there is no need to learn a new toolset.
 •	Podman is compatible with Kubernetes. Kubernetes can use Podman to manage its containers.
+
 Overview of Kubernetes and OpenShift
 Objectives
 After completing this section, students should be able to:
 •	Identify the limitations of Linux containers and the need for container orchestration.
 •	Describe the Kubernetes container orchestration tool.
 •	Describe Red Hat OpenShift Container Platform (RHOCP).
+
 Limitations of Containers
+
 Containers provide an easy way to package and run services. As the number of containers managed by an organization grows, the work of manually starting them rises exponentially along with the need to quickly respond to external demands.
 When using containers in a production environment, enterprises often require:
 •	Easy communication between a large number of services.
@@ -66,6 +80,7 @@ When using containers in a production environment, enterprises often require:
 •	Reaction to service deterioration.
 •	Gradual roll-out of new release to a set of users.
 Enterprises often require a container orchestration technology because container runtimes (such as Podman) do not adequately address the above requirements.
+
 Kubernetes Overview
 Kubernetes is an orchestration service that simplifies the deployment, management, and scaling of containerized applications.
 The smallest unit manageable in Kubernetes is a pod. A pod consists of one or more containers with their storage resources and IP address that represent a single application. Kubernetes also uses pods to orchestrate the containers inside it and to limit its resources as a single unit.
