@@ -38,8 +38,8 @@ From the Linux kernel perspective, a container is a process with restrictions. H
 Like executable files are the foundation for running processes, images are the foundation for running containers. Running containers use an immutable view of the image, allowing multiple containers to reuse the same image simultaneously. As images are files, they can be managed by versioning systems, improving automation on container and image provisioning.
 Container images need to be locally available for the container runtime to execute them, but the images are usually stored and maintained in an image repository. An image repository is just a service - public or private - where images can be stored, searched, and retrieved. Other features provided by image repositories are remote access, image metadata, authorization, or image version control.
 There are many different image repositories available, each one offering different features:
-* 	Red Hat Container Catalog
-* 	Red Hat Quay
+* 	[Red Hat Container Catalog](https://catalog.redhat.com/software/containers/explore/)
+* 	[Red Hat Quay](https://quay.io/repository/)
 * 	[Docker Hub](https://hub.docker.com/)
 * 	[Google Container Registry](https://cloud.google.com/container-registry/)
 * 	[Amazon Elastic Container Registry](https://aws.amazon.com/ecr/)
