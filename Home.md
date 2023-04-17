@@ -3,7 +3,7 @@
 Figure 1.1: Container versus operating system differences
 
 
-![](https://i2.wp.com/www.adminschoice.com/wp-content/uploads/2018/06/vm-structure.png)
+![](https://cdn-fiejl.nitrocdn.com/yNfvfiSxoeXhsQRaJFUuQCCZqugXTTRV/assets/images/optimized/rev-a166d94/blog/wp-content/uploads/2020/12/container-vms.jpg)
 
 ## Low hardware footprint
 Containers use OS internal features to create an isolated environment where resources are managed using OS facilities such as namespaces and cgroups (control groups). This approach minimizes the amount of CPU and memory overhead compared to a virtual machine hypervisor. Running an application in a VM is a way to create isolation from the running environment, but it requires a heavy layer of services to support the same low hardware footprint isolation provided by containers.
